@@ -33,7 +33,7 @@ MAVLink protokolü üzerinden drone ile gerçek zamanlı iletişim kurar; teleme
 pip install PyQt5 PyQtWebEngine pymavlink
 ```
 
-### 2. Bağlantı Ayarı
+###  Bağlantı Ayarı
 `app.py` dosyasında bağlantı adresini kendi kurulumunuza göre değiştirebilirim:
 ```python
 connection_string = 'tcp:127.0.0.1:5760'  # SITL simülatörü
@@ -41,7 +41,7 @@ connection_string = 'tcp:127.0.0.1:5760'  # SITL simülatörü
 # connection_string = '/dev/ttyUSB0'       # Seri port (telemetri radyosu)
 ```
 
-### 3. Çalıştır
+###  Çalıştır
 ```bash
 python app.py
 ```
@@ -63,7 +63,7 @@ kuasar-gcs/
 
 ## Proje Hakkında
 
-Bu proje **Teknofest** insansız hava aracı yarışması kapsamında **Kuasar** takımı üyesi olduğumdan geliştirmeye açık bir şekilde başlangıç seviyesinde tasarlanmıştır.
+Bu proje Teknofest insansız hava aracı yarışması kapsamında Kuasar takımı üyesi olduğumdan geliştirmeye açık bir şekilde başlangıç seviyesinde tasarlanmıştır.
 Arayüzde görevli olmam sebebiyle arka planda çalışan arkadaşlarım ile proje tamamlanacaktır.  
 Yer kontrol istasyonu; drone'dan gelen telemetri verilerini görüntülemek ve uçuş komutları göndermek amacıyla  yazılmıştır.
 
