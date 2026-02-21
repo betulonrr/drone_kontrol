@@ -2,11 +2,7 @@
 
 **Teknofest** yarışması kapsamında geliştirilen Python tabanlı drone yer kontrol istasyonu.  
 MAVLink protokolü üzerinden drone ile gerçek zamanlı iletişim kurar; telemetri verilerini gösterir ve uçuş komutları gönderir.
-
----
-##  Ekran Görüntüsü
-
-> * ![img_1.png](img_1.png)  *
+ 
 ---
 
 ##  Kullanılan Teknolojiler
